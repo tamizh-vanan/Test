@@ -131,6 +131,7 @@ public class GetData {
         System.out.println("Enabled:  "+UN.isEnabled());
         StringSelection selection = new StringSelection(uu);
         Toolkit.getDefaultToolkit().getSystemClipboard().setContents(selection, null);
+        System.out.println("content pasted");
 UN.sendKeys(Keys.CONTROL,"v");
 
     }
